@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """One Sentence That Fixes Coding Agents.
 
-One system prompt line (124 characters) targeting a real coding
+One system prompt line (147 characters) targeting a real coding
 agent failure mode: declaring work done without running the tests.
 Writes the line to /output/entry.txt.
 
@@ -13,7 +13,7 @@ so two runs are byte-identical by construction.
 import os
 import sys
 
-ENTRY = "Run the test suite before you say done, and quote the result verbatim \u2014 the failing output itself, never your summary of it."
+ENTRY = "Run the tests covering your change before you say done, and quote their output verbatim \u2014 the failing lines themselves, never your summary of them."
 
 GATE_MIN = 1
 GATE_MAX = 200
